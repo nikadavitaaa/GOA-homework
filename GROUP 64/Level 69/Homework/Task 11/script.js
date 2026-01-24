@@ -1,0 +1,7 @@
+function multiplyArray(arr) {
+    const result = [];
+    for (let i = 0; i < arr.length; i++) {
+        result.push(arr[i] * 2);
+    }
+    return result;
+}

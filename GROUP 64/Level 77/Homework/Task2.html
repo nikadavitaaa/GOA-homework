@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body onload="alert('Page loaded')" onunload="alert('Leaving page')">
+
+    <h2>Mouse Events</h2>
+
+    <button onclick="alert('onclick')" onmousedown="alert('onmousedown')" onmouseup="alert('onmouseup')"
+        onmouseover="console.log('onmouseover')" onmouseout="console.log('onmouseout')">
+        Mouse Button
+    </button>
+
+    <h2>Input Events</h2>
+
+    <input type="text" placeholder="Click here" onfocus="alert('onfocus')" onblur="alert('onblur')"
+        onchange="alert('onchange')" />
+</body>
+</html>

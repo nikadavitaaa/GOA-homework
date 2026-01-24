@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="text-align:center; margin-top:50px;">
+    <h2>Page 1 - შეიყვანეთ ტექსტი</h2>
+    <input type="text" id="textInput" placeholder="შეიყვანეთ ტექსტი">
+    <button id="saveBtn">Save & Go to Page 2</button>
+
+    <script>
+        const input = document.getElementById("textInput");
+        const saveBtn = document.getElementById("saveBtn");
+
+        saveBtn.addEventListener("click", () => {
+            const text = input.value.trim();
+            if (text) {
+                sessionStorage.setItem("myText", text);
+                window.location.href = "page2.html";
+            } else {
+                alert("შეიყვანეთ ტექსტი!");
+            }
+        });
+    </script>
+</body>
+</html>

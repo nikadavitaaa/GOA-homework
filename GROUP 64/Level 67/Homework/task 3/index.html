@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Rock Paper Scissors</h1>
+
+    <div id="scoreboard">
+        <p>Your score: <span id="userScore">0</span></p>
+        <p>Computer score: <span id="computerScore">0</span></p>
+    </div>
+
+    <div id="result">Make a choice</div>
+    <p id="computerChoiceText"></p>
+
+    <div class="choices">
+        <div class="choice" id="rock" onclick="play('rock')">
+            <img src="rock.png">
+            <p>Rock</p>
+        </div>
+
+        <div class="choice" id="paper" onclick="play('paper')">
+            <img src="paper.png">
+            <p>Paper</p>
+        </div>
+
+        <div class="choice" id="scissors" onclick="play('scissors')">
+            <img src="scissors.png">
+            <p>Scissors</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
