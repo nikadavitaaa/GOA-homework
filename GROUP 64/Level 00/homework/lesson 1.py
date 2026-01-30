@@ -14,7 +14,7 @@ left(90)
 forward(250)
 left(90)
 forward(95)
-# i painted the shape 0f the house and now im working on the door, roof and the window
+# i painted the shape of the house and now im working on the door, roof and the window
 
 
 
